@@ -1,0 +1,30 @@
+# ===== DATASET (demasiado pesado para GitHub) =====
+Dataset_S2S_Final/
+
+# ===== MODEL CHECKPOINTS =====
+Model_Checkpoints/
+Resultados/*.pth
+
+# ==== CARPETAS ESPECÍFICAS ====
+Latex_files/
+
+
+# ===== ARCHIVOS ACADÉMICOS PERSONALES (opcional, si no quieres subir) =====
+outline_20212979.pdf
+PPTS_20212979.pdf
+Tema_proyecto_20212979_1IBM09.pdf
+
+# ===== MATLAB =====
+*.asv
+*.mex*
+
+# ===== PYTHON / JUPYTER =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
